@@ -40,7 +40,7 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented user stories:
 
-<img src='http://i.imgur.com/link/to/your/gif/file.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+<img src='https://www.loom.com/share/d4731c36a6634561b4a4115ed40ed423' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
 
 GIF created with Loom!
